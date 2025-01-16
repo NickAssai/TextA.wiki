@@ -1,0 +1,9 @@
+► Scales	Весы
+
+
+GET /scales/get-instant-weight Получение текущего веса с весов
+GET /scales/getall Получение списка всех подключенных весов
+GET /scales/getdesc 
+POST /scales/set-tare Установка тары для веса + 
+POST /scales/set-tare-value Установка конкретного значения тары для веса
+POST /scales/set-zero Установка нулевого значения для веса +
